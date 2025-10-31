@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メール詳細 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html" style="color: var(--accent-gold);">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="email.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← メール配信一覧に戻る</a>
+    </div>
+
+    <!-- メール詳細 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 30px;">
+        <div>
+          <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 10px; letter-spacing: 1px;">新メニュー登場のお知らせ</h2>
+          <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 15px;">メールID: EMAIL001</p>
+        </div>
+        <div>
+          <span class="badge badge-success" style="font-size: 14px; padding: 8px 20px;">配信完了</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">送信情報</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">送信先</td>
+              <td style="padding: 8px 0; font-size: 14px;">全顧客</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">配信日時</td>
+              <td style="padding: 8px 0; font-size: 14px;">2024/03/20 10:00</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">配信種別</td>
+              <td style="padding: 8px 0; font-size: 14px;">即時配信</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">件名</td>
+              <td style="padding: 8px 0; font-size: 14px;">新メニュー登場のお知らせ</td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">配信結果</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">送信数</td>
+              <td style="padding: 8px 0; font-size: 14px;">15,000件</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">配信成功</td>
+              <td style="padding: 8px 0; font-size: 14px;">14,950件</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">配信失敗</td>
+              <td style="padding: 8px 0; font-size: 14px; color: #C62828;">50件</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">開封数</td>
+              <td style="padding: 8px 0; font-size: 14px; color: var(--accent-gold);">8,500件</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">開封率</td>
+              <td style="padding: 8px 0; font-size: 14px; color: var(--accent-gold);">56.9%</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top: 30px;">
+        <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">メール本文</h3>
+        <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px; font-size: 14px; line-height: 1.8; white-space: pre-wrap;">
+この度は、レストラン○○をご利用いただき、誠にありがとうございます。
+
+新メニューが登場いたしました！
+春の食材をふんだんに使った特別なメニューをご用意しております。
+
+ぜひこの機会にご来店くださいませ。
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メール作成 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html" style="color: var(--accent-gold);">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="email.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← メール配信一覧に戻る</a>
+    </div>
+
+    <!-- メール作成フォーム -->
+    <div class="card">
+      <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 30px; letter-spacing: 1px;">メール作成</h2>
+      
+      <form>
+        <!-- 送信先設定 -->
+        <div style="margin-bottom: 40px;">
+          <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--accent-gold); color: var(--text-dark);">送信先設定</h3>
+          
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label class="form-label">送信先タイプ<span style="color: var(--accent-gold);">*</span></label>
+              <select class="form-input" id="recipient-type" required>
+                <option value="">選択してください</option>
+                <option value="all">全顧客</option>
+                <option value="member">会員ランク別</option>
+                <option value="service">サービス利用者</option>
+                <option value="selected">個別選択</option>
+                <option value="guest">参列ゲスト</option>
+              </select>
+            </div>
+            <div class="form-group" id="member-rank-field" style="display: none;">
+              <label class="form-label">会員ランク</label>
+              <select class="form-input">
+                <option value="">選択してください</option>
+                <option>ゴールド会員</option>
+                <option>シルバー会員</option>
+                <option>ブロンズ会員</option>
+              </select>
+            </div>
+            <div class="form-group" id="service-field" style="display: none;">
+              <label class="form-label">サービス</label>
+              <select class="form-input">
+                <option value="">選択してください</option>
+                <option>婚礼</option>
+                <option>ホテル</option>
+                <option>レストラン</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top: 15px; padding: 15px; background: var(--secondary-white); border-radius: 8px;">
+            <p style="font-size: 14px; color: var(--text-medium);">
+              送信予定数: <span style="font-weight: 600; color: var(--accent-gold);">15,000件</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- メール内容 -->
+        <div style="margin-bottom: 40px;">
+          <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--accent-gold); color: var(--text-dark);">メール内容</h3>
+          
+          <div class="form-group">
+            <label class="form-label">件名<span style="color: var(--accent-gold);">*</span></label>
+            <input type="text" class="form-input" placeholder="例: 新メニュー登場のお知らせ" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">本文<span style="color: var(--accent-gold);">*</span></label>
+            <textarea class="form-input" rows="12" placeholder="メール本文を入力してください" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">署名</label>
+            <textarea class="form-input" rows="4" placeholder="メール署名（空欄でデフォルト署名を使用）"></textarea>
+          </div>
+        </div>
+
+        <!-- 配信設定 -->
+        <div style="margin-bottom: 40px;">
+          <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--accent-gold); color: var(--text-dark);">配信設定</h3>
+          
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label class="form-label">配信日時<span style="color: var(--accent-gold);">*</span></label>
+              <input type="datetime-local" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">配信種別<span style="color: var(--accent-gold);">*</span></label>
+              <select class="form-input" required>
+                <option value="">選択してください</option>
+                <option>即時配信</option>
+                <option>予約配信</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top: 15px;">
+            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+              <input type="checkbox" style="width: 20px; height: 20px; cursor: pointer;">
+              <span style="font-size: 14px; color: var(--text-medium);">クーポンを添付する</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- プレビュー -->
+        <div style="margin-bottom: 40px;">
+          <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--accent-gold); color: var(--text-dark);">プレビュー</h3>
+          
+          <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px; border: 1px solid var(--border-light);">
+            <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 10px;">From: noreply@example.com</div>
+            <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 15px;">To: 山田 太郎 様</div>
+            <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 15px;">件名: <span style="color: var(--text-dark);">（件名が表示されます）</span></div>
+            <div style="padding-top: 15px; border-top: 1px solid var(--border-light); color: var(--text-medium); font-style: italic;">
+              メールプレビューがここに表示されます
+            </div>
+          </div>
+        </div>
+
+        <!-- ボタン -->
+        <div style="display: flex; gap: 15px; justify-content: flex-end; padding-top: 20px; border-top: 1px solid var(--border-light);">
+          <a href="email.html" class="btn btn-outline" style="width: 120px;">キャンセル</a>
+          <button type="submit" class="btn btn-primary" style="width: 120px;">送信する</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    // 送信先タイプの表示切り替え
+    const recipientType = document.getElementById('recipient-type');
+    const memberRankField = document.getElementById('member-rank-field');
+    const serviceField = document.getElementById('service-field');
+    
+    recipientType.addEventListener('change', function() {
+      if (this.value === 'member') {
+        memberRankField.style.display = 'block';
+        serviceField.style.display = 'none';
+      } else if (this.value === 'service') {
+        memberRankField.style.display = 'none';
+        serviceField.style.display = 'block';
+      } else {
+        memberRankField.style.display = 'none';
+        serviceField.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
+

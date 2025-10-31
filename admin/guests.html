@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>参列ゲスト管理 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html" style="color: var(--accent-gold);">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 検索・フィルター -->
+    <div class="card">
+      <h3 class="card-title">参列ゲスト検索</h3>
+      <div style="display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 15px; align-items: end;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">検索キーワード</label>
+          <input type="text" class="form-input" placeholder="氏名、メールアドレス">
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">既婚/未婚</label>
+          <select class="form-input">
+            <option>すべて</option>
+            <option>既婚</option>
+            <option>未婚</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">年齢層</label>
+          <select class="form-input">
+            <option>すべて</option>
+            <option>20代</option>
+            <option>30代</option>
+            <option>40代</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" style="height: fit-content;">検索</button>
+      </div>
+    </div>
+
+    <!-- 参列ゲスト一覧 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3 class="card-title" style="margin-bottom: 0; border: none; padding: 0;">参列ゲスト一覧</h3>
+        <div style="display: flex; align-items: center; gap: 15px;">
+          <div style="font-size: 13px; color: var(--text-medium);">
+            全 200,000 件中 1-20 件を表示
+          </div>
+        </div>
+      </div>
+      
+      <table class="table">
+        <thead>
+          <tr>
+            <th>氏名</th>
+            <th>メールアドレス</th>
+            <th>既婚/未婚</th>
+            <th>年齢層</th>
+            <th>参列回数</th>
+            <th>最終参列日</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>鈴木 花子</td>
+            <td>suzuki.h@example.com</td>
+            <td>未婚</td>
+            <td>20代</td>
+            <td>1回</td>
+            <td>2024/03/05</td>
+            <td><a href="guest-detail.html?id=1" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>田中 健太</td>
+            <td>tanaka.k@example.com</td>
+            <td>未婚</td>
+            <td>30代</td>
+            <td>2回</td>
+            <td>2024/02/20</td>
+            <td><a href="guest-detail.html?id=1" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>佐藤 美咲</td>
+            <td>sato.m@example.com</td>
+            <td>既婚</td>
+            <td>30代</td>
+            <td>1回</td>
+            <td>2024/01/15</td>
+            <td><a href="guest-detail.html?id=1" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+        <div style="font-size: 13px; color: var(--text-medium);">
+          ページ 1 / 10,000
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-secondary" style="padding: 8px 16px;">前へ</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px;">次へ</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

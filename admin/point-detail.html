@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポイント取引詳細 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html" style="color: var(--accent-gold);">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="points.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← ポイント取引一覧に戻る</a>
+    </div>
+
+    <!-- ポイント取引詳細 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 30px;">
+        <div>
+          <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 10px; letter-spacing: 1px;">ポイント取引詳細</h2>
+          <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 15px;">取引ID: TXN001</p>
+        </div>
+        <div>
+          <span class="badge badge-success" style="font-size: 14px; padding: 8px 20px;">確定</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">取引情報</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">取引種別</td>
+              <td style="padding: 8px 0; font-size: 14px;">
+                <span class="badge badge-success">付与</span>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">ポイント</td>
+              <td style="padding: 8px 0; font-size: 14px;">
+                <span style="color: var(--accent-gold); font-weight: 600; font-size: 18px;">+500</span>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">取引日時</td>
+              <td style="padding: 8px 0; font-size: 14px;">2024/03/15 14:30</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">サービス</td>
+              <td style="padding: 8px 0; font-size: 14px;">ホテル</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">ステータス</td>
+              <td style="padding: 8px 0; font-size: 14px;">
+                <span class="badge badge-success">確定</span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">顧客情報</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">顧客名</td>
+              <td style="padding: 8px 0; font-size: 14px;">山田 太郎</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">顧客ID</td>
+              <td style="padding: 8px 0; font-size: 14px;">CUST001</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">取引後残高</td>
+              <td style="padding: 8px 0; font-size: 14px;">
+                <span style="color: var(--accent-gold); font-weight: 600; font-size: 18px;">2,500P</span>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">連携元サービス</td>
+              <td style="padding: 8px 0; font-size: 14px;">ホテル管理システム</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">連携ID</td>
+              <td style="padding: 8px 0; font-size: 14px;">HTL20240315001</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 取引履歴 -->
+    <div class="card">
+      <h3 class="card-title">該当サービス利用情報</h3>
+      <table style="width: 100%; border-collapse: collapse;">
+        <tr>
+          <td style="padding: 12px 0; color: var(--text-medium); font-size: 13px; width: 150px; border-bottom: 1px solid var(--border-light);">利用日</td>
+          <td style="padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--border-light);">2024/03/15</td>
+        </tr>
+        <tr>
+          <td style="padding: 12px 0; color: var(--text-medium); font-size: 13px; border-bottom: 1px solid var(--border-light);">利用金額</td>
+          <td style="padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--border-light);">50,000円</td>
+        </tr>
+        <tr>
+          <td style="padding: 12px 0; color: var(--text-medium); font-size: 13px; border-bottom: 1px solid var(--border-light);">付与率</td>
+          <td style="padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--border-light);">1%</td>
+        </tr>
+        <tr>
+          <td style="padding: 12px 0; color: var(--text-medium); font-size: 13px; border-bottom: 1px solid var(--border-light);">宿泊プラン</td>
+          <td style="padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--border-light);">スタンダードルーム 1泊</td>
+        </tr>
+        <tr>
+          <td style="padding: 12px 0; color: var(--text-medium); font-size: 13px;">連携データ</td>
+          <td style="padding: 12px 0; font-size: 14px;">
+            <button class="btn btn-outline" style="padding: 6px 16px; font-size: 12px;">詳細を確認</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
+

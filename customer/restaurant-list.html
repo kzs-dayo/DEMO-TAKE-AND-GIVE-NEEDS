@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>レストラン一覧 - 顧客管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Member Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ホーム</a></li>
+          <li><a href="points.html">ポイント</a></li>
+          <li><a href="history.html">利用履歴</a></li>
+          <li><a href="profile.html">マイページ</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <div class="user-avatar">山</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="dashboard.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← ホームに戻る</a>
+    </div>
+
+    <!-- ページタイトル -->
+    <div class="card" style="background: linear-gradient(135deg, var(--primary-white), var(--accent-beige)); border: none; margin-bottom: 30px;">
+      <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 8px; letter-spacing: 1px;">レストラン予約</h2>
+      <p style="color: var(--text-medium); font-size: 14px;">ご希望のレストランをお選びください</p>
+    </div>
+
+    <!-- 検索・フィルター -->
+    <div class="card">
+      <div style="display: grid; grid-template-columns: 1fr auto; gap: 15px;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <input type="text" class="form-input" placeholder="レストラン名で検索">
+        </div>
+        <button class="btn btn-primary" style="height: fit-content;">検索</button>
+      </div>
+    </div>
+
+    <!-- レストラン一覧 -->
+    <div class="grid grid-3">
+      <!-- レストラン1 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">restaurant</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">レストラン○○</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都港区○○1-2-3</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge badge-success" style="font-size: 11px; padding: 3px 8px;">営業中</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">1%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">フランス料理を中心としたエレガントな空間で、特別なひとときをお楽しみいただけます。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">予約可能</span>
+          <span class="icon" style="font-size: 20px; color: var(--accent-gold);">arrow_forward</span>
+        </div>
+      </div>
+
+      <!-- レストラン2 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">local_dining</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">イタリアンレストラン△△</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都渋谷区○○2-4-6</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge badge-success" style="font-size: 11px; padding: 3px 8px;">営業中</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">1%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">シェフ厳選の素材を使った本格イタリアン。カジュアルな雰囲気でお気軽にご利用いただけます。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">予約可能</span>
+          <span class="icon" style="font-size: 20px; color: var(--accent-gold);">arrow_forward</span>
+        </div>
+      </div>
+
+      <!-- レストラン3 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">wine_bar</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">レストラン◇◇</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都中央区○○3-5-7</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge" style="background: #FFEBEE; color: #C62828; font-size: 11px; padding: 3px 8px;">満席</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">1%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">厳選されたワインとフランス料理をお楽しみいただける上質な空間です。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">満席</span>
+          <span class="icon" style="font-size: 20px; color: var(--text-light);">close</span>
+        </div>
+      </div>
+
+      <!-- レストラン4 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">ramen_dining</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">和食レストラン◆◆</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都千代田区○○4-6-8</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge badge-success" style="font-size: 11px; padding: 3px 8px;">営業中</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">1%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">四季折々の旬の素材を使った本格和食。落ち着いた雰囲気でお食事をお楽しみいただけます。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">予約可能</span>
+          <span class="icon" style="font-size: 20px; color: var(--accent-gold);">arrow_forward</span>
+        </div>
+      </div>
+
+      <!-- レストラン5 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">lunch_dining</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">レストラン☆☆</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都新宿区○○5-7-9</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge badge-success" style="font-size: 11px; padding: 3px 8px;">営業中</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">2%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">季節の食材を活かした創作料理。特別な日のお食事に最適です。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">予約可能</span>
+          <span class="icon" style="font-size: 20px; color: var(--accent-gold);">arrow_forward</span>
+        </div>
+      </div>
+
+      <!-- レストラン6 -->
+      <div class="card" style="cursor: pointer; transition: all 0.3s ease;" onclick="location.href='restaurant-booking.html'">
+        <div style="width: 100%; height: 180px; border-radius: 8px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 80px;">dinner_dining</span>
+        </div>
+        <h3 style="font-size: 18px; font-weight: 500; margin-bottom: 8px;">レストラン□□</h3>
+        <p style="color: var(--text-medium); font-size: 13px; margin-bottom: 10px; line-height: 1.6;">東京都世田谷区○○6-8-10</p>
+        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
+          <span class="badge badge-success" style="font-size: 11px; padding: 3px 8px;">営業中</span>
+          <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 11px; padding: 3px 8px;">1%還元</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-dark); line-height: 1.6; margin-bottom: 15px;">カジュアルな雰囲気で楽しめるファミリーレストラン。お子様連れでも安心です。</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span style="font-size: 12px; color: var(--text-medium);">予約可能</span>
+          <span class="icon" style="font-size: 20px; color: var(--accent-gold);">arrow_forward</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <style>
+    /* カードホバーエフェクト */
+    @media (min-width: 769px) {
+      .grid > .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px var(--shadow-medium);
+        border-color: var(--accent-gold);
+      }
+    }
+
+    /* モバイル対応 */
+    @media (max-width: 768px) {
+      .grid.grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</body>
+</html>
+

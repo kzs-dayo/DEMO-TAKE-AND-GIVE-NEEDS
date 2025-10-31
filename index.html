@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>デモ画面一覧 - 顧客管理システム</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-container" style="min-height: 100vh; padding: 60px 20px;">
+    <div style="max-width: 800px; margin: 0 auto; width: 100%;">
+      <div style="text-align: center; margin-bottom: 60px;">
+        <h1 style="font-size: 40px; font-weight: 300; letter-spacing: 3px; margin-bottom: 15px; color: var(--text-dark);">顧客管理システム</h1>
+        <p style="font-size: 16px; color: var(--text-medium);">デモ画面一覧</p>
+        <div style="width: 80px; height: 2px; background: linear-gradient(90deg, var(--accent-gold), transparent); margin: 20px auto;"></div>
+      </div>
+
+      <div class="grid grid-2" style="gap: 30px;">
+        <!-- 顧客向けアプリ -->
+        <div class="card" style="text-align: center;">
+          <h2 style="font-size: 24px; font-weight: 300; margin-bottom: 20px; letter-spacing: 2px;">顧客向けアプリ</h2>
+          <div style="display: flex; flex-direction: column; gap: 15px;">
+            <a href="customer/login.html" class="btn btn-outline">ログイン画面</a>
+            <a href="customer/dashboard.html" class="btn btn-outline">トップページ（ダッシュボード）</a>
+            <a href="customer/restaurant-list.html" class="btn btn-outline">レストラン一覧</a>
+            <a href="customer/restaurant-booking.html" class="btn btn-outline">レストラン予約</a>
+            <a href="customer/restaurant-payment.html" class="btn btn-outline">決済確認</a>
+            <a href="customer/points.html" class="btn btn-outline">ポイント管理</a>
+            <a href="customer/profile.html" class="btn btn-outline">マイページ</a>
+            <a href="customer/history.html" class="btn btn-outline">利用履歴</a>
+          </div>
+        </div>
+
+        <!-- 管理画面 -->
+        <div class="card" style="text-align: center;">
+          <h2 style="font-size: 24px; font-weight: 300; margin-bottom: 20px; letter-spacing: 2px;">管理画面</h2>
+          <div style="display: flex; flex-direction: column; gap: 15px;">
+            <a href="admin/login.html" class="btn btn-outline">ログイン画面</a>
+            <a href="admin/dashboard.html" class="btn btn-outline">ダッシュボード</a>
+            <a href="admin/customers.html" class="btn btn-outline">顧客一覧</a>
+            <a href="admin/customer-detail.html" class="btn btn-outline">顧客詳細</a>
+            <a href="admin/points.html" class="btn btn-outline">ポイント管理</a>
+            <a href="admin/point-detail.html" class="btn btn-outline">ポイント取引詳細</a>
+            <a href="admin/guests.html" class="btn btn-outline">参列ゲスト管理</a>
+            <a href="admin/guest-new.html" class="btn btn-outline">参列ゲスト登録</a>
+            <a href="admin/guest-detail.html" class="btn btn-outline">参列ゲスト詳細</a>
+            <a href="admin/coupons.html" class="btn btn-outline">クーポン配布</a>
+            <a href="admin/coupon-new.html" class="btn btn-outline">クーポン作成</a>
+            <a href="admin/coupon-detail.html" class="btn btn-outline">クーポン詳細</a>
+            <a href="admin/email.html" class="btn btn-outline">メール配信</a>
+            <a href="admin/email-new.html" class="btn btn-outline">メール作成</a>
+            <a href="admin/email-detail.html" class="btn btn-outline">メール詳細</a>
+            <a href="admin/analytics.html" class="btn btn-outline">顧客層分析</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 50px; padding-top: 40px; border-top: 1px solid var(--border-light);">
+        <p style="font-size: 13px; color: var(--text-medium);">
+          本デモ画面は、顧客管理システムのプロトタイプです。<br>
+          デザインは白基調で高級感のあるブライダル業界向けの仕様となっています。
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

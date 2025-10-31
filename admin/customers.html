@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>顧客一覧 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html" style="color: var(--accent-gold);">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 検索・フィルター -->
+    <div class="card">
+      <h3 class="card-title">顧客検索</h3>
+      <div style="display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 15px; align-items: end;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">検索キーワード</label>
+          <input type="text" class="form-input" placeholder="氏名、メールアドレス、電話番号">
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">会員ステータス</label>
+          <select class="form-input">
+            <option>すべて</option>
+            <option>ゴールド会員</option>
+            <option>シルバー会員</option>
+            <option>一般会員</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">サービス利用</label>
+          <select class="form-input">
+            <option>すべて</option>
+            <option>婚礼</option>
+            <option>ホテル</option>
+            <option>レストラン</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" style="height: fit-content;">検索</button>
+      </div>
+    </div>
+
+    <!-- 顧客一覧 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3 class="card-title" style="margin-bottom: 0; border: none; padding: 0;">顧客一覧</h3>
+        <div style="font-size: 13px; color: var(--text-medium);">
+          全 120,000 件中 1-20 件を表示
+        </div>
+      </div>
+      
+      <table class="table">
+        <thead>
+          <tr>
+            <th>顧客ID</th>
+            <th>氏名</th>
+            <th>メールアドレス</th>
+            <th>会員ステータス</th>
+            <th>ポイント残高</th>
+            <th>最終利用日</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CUST001</td>
+            <td>山田 太郎</td>
+            <td>yamada@example.com</td>
+            <td><span class="badge badge-gold">ゴールド会員</span></td>
+            <td style="color: var(--accent-gold); font-weight: 500;">2,500P</td>
+            <td>2024/03/15</td>
+            <td><a href="customer-detail.html?id=CUST001" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>CUST002</td>
+            <td>佐藤 花子</td>
+            <td>sato@example.com</td>
+            <td><span class="badge badge-silver">シルバー会員</span></td>
+            <td style="color: var(--accent-gold); font-weight: 500;">1,200P</td>
+            <td>2024/03/14</td>
+            <td><a href="customer-detail.html?id=CUST002" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>CUST003</td>
+            <td>鈴木 一郎</td>
+            <td>suzuki@example.com</td>
+            <td><span class="badge badge-gold">ゴールド会員</span></td>
+            <td style="color: var(--accent-gold); font-weight: 500;">5,800P</td>
+            <td>2024/03/15</td>
+            <td><a href="customer-detail.html?id=CUST003" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>CUST004</td>
+            <td>田中 美咲</td>
+            <td>tanaka@example.com</td>
+            <td><span class="badge">一般会員</span></td>
+            <td style="color: var(--accent-gold); font-weight: 500;">500P</td>
+            <td>2024/03/14</td>
+            <td><a href="customer-detail.html?id=CUST004" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>CUST005</td>
+            <td>伊藤 健太</td>
+            <td>ito@example.com</td>
+            <td><span class="badge badge-silver">シルバー会員</span></td>
+            <td style="color: var(--accent-gold); font-weight: 500;">3,200P</td>
+            <td>2024/03/13</td>
+            <td><a href="customer-detail.html?id=CUST005" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+        <div style="font-size: 13px; color: var(--text-medium);">
+          ページ 1 / 6,000
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-secondary" style="padding: 8px 16px;">前へ</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px;">次へ</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

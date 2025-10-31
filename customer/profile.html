@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マイページ - 顧客管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Member Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ホーム</a></li>
+          <li><a href="points.html">ポイント</a></li>
+          <li><a href="history.html">利用履歴</a></li>
+          <li><a href="profile.html" style="color: var(--accent-gold);">マイページ</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <div class="user-avatar">山</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- プロフィールヘッダー -->
+    <div class="card" style="background: linear-gradient(135deg, var(--primary-white), var(--accent-beige));">
+      <div style="display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
+        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-gold), #C9A961); display: flex; align-items: center; justify-content: center; color: white; font-size: 36px; font-weight: 300; box-shadow: 0 4px 16px var(--shadow-medium);">
+          山
+        </div>
+        <div style="flex: 1;">
+          <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 10px; letter-spacing: 1px;">山田 太郎</h2>
+          <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 15px;">yamada@example.com</p>
+          <span class="badge badge-gold" style="font-size: 14px; padding: 6px 16px;">ゴールド会員</span>
+          <div style="margin-top: 15px; font-size: 13px; color: var(--text-medium);">
+            次回ステータス更新まで: あと50,000円
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 基本情報 -->
+    <div class="card">
+      <h3 class="card-title">基本情報</h3>
+      <form>
+        <div class="grid grid-2">
+          <div class="form-group">
+            <label class="form-label">氏名（姓）</label>
+            <input type="text" class="form-input" value="山田" readonly>
+          </div>
+          <div class="form-group">
+            <label class="form-label">氏名（名）</label>
+            <input type="text" class="form-input" value="太郎" readonly>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">メールアドレス</label>
+          <input type="email" class="form-input" value="yamada@example.com">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">電話番号</label>
+          <input type="tel" class="form-input" value="090-1234-5678">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">住所</label>
+          <input type="text" class="form-input" value="東京都渋谷区○○1-2-3">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">生年月日</label>
+          <input type="date" class="form-input" value="1990-01-01">
+        </div>
+        
+        <div style="margin-top: 30px; text-align: right;">
+          <button type="submit" class="btn btn-primary">変更を保存</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- 会員ステータス情報 -->
+    <div class="card">
+      <h3 class="card-title">会員ステータス</h3>
+      <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px; margin-bottom: 20px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+          <div>
+            <div style="font-size: 18px; font-weight: 500; margin-bottom: 5px;">ゴールド会員</div>
+            <div style="font-size: 13px; color: var(--text-medium);">2024/01/01 より</div>
+          </div>
+          <span class="badge badge-gold" style="font-size: 14px; padding: 8px 20px;">現在</span>
+        </div>
+        <div style="background: var(--border-light); height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 10px;">
+          <div style="background: linear-gradient(90deg, var(--accent-gold), #C9A961); height: 100%; width: 65%;"></div>
+        </div>
+        <div style="font-size: 12px; color: var(--text-medium);">
+          次回ステータス更新まで: あと50,000円のご利用で<br>
+          <strong style="color: var(--accent-gold);">プラチナ会員</strong>に昇格できます
+        </div>
+      </div>
+      
+      <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px;">
+        <h4 style="font-size: 16px; margin-bottom: 15px; font-weight: 500;">ステータス特典</h4>
+        <ul style="list-style: none; padding: 0;">
+          <li style="padding: 8px 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: center; gap: 10px;">
+            <span class="icon icon-sm">check_circle</span>
+            <span>ポイント付与率 1.5倍</span>
+          </li>
+          <li style="padding: 8px 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: center; gap: 10px;">
+            <span class="icon icon-sm">check_circle</span>
+            <span>ホテル宿泊特典</span>
+          </li>
+          <li style="padding: 8px 0; display: flex; align-items: center; gap: 10px;">
+            <span class="icon icon-sm">check_circle</span>
+            <span>レストラン優先予約</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 利用実績サマリー -->
+    <div class="card">
+      <h3 class="card-title">ご利用実績サマリー</h3>
+      <div class="grid grid-3">
+        <div class="stat-card">
+          <div class="stat-label">婚礼利用</div>
+          <div class="stat-value">1回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 250,000円</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">ホテル利用</div>
+          <div class="stat-value">3回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 150,000円</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">レストラン利用</div>
+          <div class="stat-value">5回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 75,000円</div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

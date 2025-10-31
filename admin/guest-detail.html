@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>参列ゲスト詳細 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html" style="color: var(--accent-gold);">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="guests.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← 参列ゲスト一覧に戻る</a>
+    </div>
+
+    <!-- 参列ゲスト基本情報 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 30px;">
+        <div style="display: flex; align-items: center; gap: 25px;">
+          <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); display: flex; align-items: center; justify-content: center; color: var(--accent-gold); font-size: 32px; font-weight: 300;">
+            鈴
+          </div>
+          <div>
+            <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 8px; letter-spacing: 1px;">鈴木 花子</h2>
+            <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 10px;">参列ゲストID: GUEST001</p>
+            <div style="display: flex; gap: 10px;">
+              <span class="badge badge-success" style="font-size: 14px; padding: 6px 16px;">未婚</span>
+              <span class="badge badge-silver" style="font-size: 14px; padding: 6px 16px;">20代</span>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: right;">
+          <button class="btn btn-primary">顧客登録へ</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">基本情報</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">メールアドレス</td>
+              <td style="padding: 8px 0; font-size: 14px;">suzuki.h@example.com</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">電話番号</td>
+              <td style="padding: 8px 0; font-size: 14px;">090-2345-6789</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">住所</td>
+              <td style="padding: 8px 0; font-size: 14px;">東京都新宿区○○2-4-6</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">生年月日</td>
+              <td style="padding: 8px 0; font-size: 14px;">1998/05/20</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">登録日</td>
+              <td style="padding: 8px 0; font-size: 14px;">2024/03/05</td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">参列情報</h3>
+          <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px;">
+            <div style="font-size: 32px; font-weight: 300; color: var(--text-dark); margin-bottom: 10px;">1回</div>
+            <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 15px;">総参列回数</div>
+            <div style="padding-top: 15px; border-top: 1px solid var(--border-light);">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                <span style="font-size: 13px; color: var(--text-medium);">最終参列日</span>
+                <span style="font-size: 14px; font-weight: 500;">2024/03/05</span>
+              </div>
+              <div style="display: flex; justify-content: space-between;">
+                <span style="font-size: 13px; color: var(--text-medium);">初回参列日</span>
+                <span style="font-size: 14px; font-weight: 500;">2024/03/05</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 参列履歴 -->
+    <div class="card">
+      <h3 class="card-title">参列履歴</h3>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>参列日</th>
+            <th>新郎新婦名</th>
+            <th>会場</th>
+            <th>関係性</th>
+            <th>ステータス</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024/03/05</td>
+            <td>山田 太郎・山田 花子</td>
+            <td>婚礼式場○○</td>
+            <td>友人</td>
+            <td><span class="badge badge-success">参列済み</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 問い合わせ・アクション履歴 -->
+    <div class="card">
+      <h3 class="card-title">問い合わせ・アクション履歴</h3>
+      <div style="padding: 15px; background: var(--secondary-white); border-radius: 8px; margin-bottom: 10px;">
+        <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 5px;">2024/03/06 10:30</div>
+        <div style="font-size: 14px; color: var(--text-dark);">問い合わせあり：結婚式のご相談</div>
+      </div>
+      <div style="padding: 15px; background: var(--secondary-white); border-radius: 8px;">
+        <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 5px;">2024/03/10 14:20</div>
+        <div style="font-size: 14px; color: var(--text-dark);">メール送信：おすすめプラン紹介</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

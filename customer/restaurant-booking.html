@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>レストラン予約 - 顧客管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Member Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ホーム</a></li>
+          <li><a href="points.html">ポイント</a></li>
+          <li><a href="history.html">利用履歴</a></li>
+          <li><a href="profile.html">マイページ</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <div class="user-avatar">山</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="dashboard.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← ホームに戻る</a>
+    </div>
+
+    <!-- レストラン情報 -->
+    <div class="card" style="background: linear-gradient(135deg, var(--primary-white), var(--accent-beige)); border: none; margin-bottom: 30px;">
+      <div style="display: flex; gap: 20px; align-items: center;">
+        <div style="width: 120px; height: 120px; border-radius: 12px; background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-beige)); display: flex; align-items: center; justify-content: center;">
+          <span class="icon icon-lg" style="color: var(--accent-gold); font-size: 60px;">restaurant</span>
+        </div>
+        <div style="flex: 1;">
+          <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 8px; letter-spacing: 1px;">レストラン○○</h2>
+          <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 10px;">東京都港区○○1-2-3</p>
+          <div style="display: flex; gap: 8px;">
+            <span class="badge badge-success" style="font-size: 12px; padding: 4px 12px;">営業中</span>
+            <span class="badge" style="background: var(--accent-gold-light); color: var(--accent-gold); font-size: 12px; padding: 4px 12px;">ポイント1%還元</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 予約フォーム -->
+    <div class="card">
+      <h3 class="card-title">予約情報</h3>
+      
+      <form id="booking-form">
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">来店日時<span style="color: var(--accent-gold);">*</span></label>
+          <div style="display: grid; grid-template-columns: auto 1fr; gap: 15px;">
+            <input type="date" class="form-input" required>
+            <select class="form-input" required>
+              <option value="">時間を選択</option>
+              <option>11:00</option>
+              <option>11:30</option>
+              <option>12:00</option>
+              <option>12:30</option>
+              <option>17:00</option>
+              <option>17:30</option>
+              <option>18:00</option>
+              <option>18:30</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">ご利用人数<span style="color: var(--accent-gold);">*</span></label>
+          <select class="form-input" required>
+            <option value="">人数を選択</option>
+            <option>1名</option>
+            <option>2名</option>
+            <option>3名</option>
+            <option>4名</option>
+            <option>5名</option>
+            <option>6名以上</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">コース選択<span style="color: var(--accent-gold);">*</span></label>
+          <select class="form-input" id="course-select" required>
+            <option value="">コースを選択</option>
+            <option data-price="5000">ランチコース - 5,000円</option>
+            <option data-price="8000">スタンダードコース - 8,000円</option>
+            <option data-price="12000">ディナーコース - 12,000円</option>
+            <option data-price="15000">スペシャルコース - 15,000円</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">お連れ様のお食事</label>
+          <select class="form-input" id="guest-course-select">
+            <option value="">お連れ様のコースを選択</option>
+            <option data-price="0">なし</option>
+            <option data-price="5000">ランチコース - 5,000円</option>
+            <option data-price="8000">スタンダードコース - 8,000円</option>
+            <option data-price="12000">ディナーコース - 12,000円</option>
+            <option data-price="15000">スペシャルコース - 15,000円</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">アレルギー・要望</label>
+          <textarea class="form-input" rows="3" placeholder="食物アレルギーや特別なご要望がございましたらご記入ください"></textarea>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <label class="form-label">ご連絡先電話番号</label>
+          <input type="tel" class="form-input" placeholder="090-1234-5678">
+        </div>
+
+        <!-- 料金サマリー -->
+        <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px; margin-bottom: 30px;">
+          <h4 style="font-size: 16px; font-weight: 500; margin-bottom: 15px;">お支払い内容</h4>
+          <div id="price-summary" style="font-size: 14px; color: var(--text-medium); line-height: 2;">
+            コースを選択してください
+          </div>
+        </div>
+
+        <!-- クーポンコード -->
+        <div style="margin-bottom: 30px; padding: 20px; border: 2px solid var(--border-light); border-radius: 8px; background: var(--secondary-white);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <div>
+              <h4 style="font-size: 16px; font-weight: 500; margin-bottom: 5px;">クーポンコード</h4>
+              <p style="font-size: 13px; color: var(--text-medium);">クーポンをお持ちの方はご利用ください</p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="toggle-coupon">使用する</button>
+          </div>
+          <div id="coupon-input" style="display: none;">
+            <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+              <input type="text" class="form-input" id="coupon-code" placeholder="クーポンコードを入力" style="font-family: monospace; flex: 1;">
+              <button type="button" class="btn btn-primary" id="apply-coupon" style="width: fit-content;">適用</button>
+            </div>
+            <p style="font-size: 12px; color: var(--text-medium);" id="coupon-message"></p>
+          </div>
+        </div>
+
+        <!-- ポイント利用 -->
+        <div style="margin-bottom: 30px; padding: 20px; border: 2px solid var(--accent-gold-light); border-radius: 8px; background: var(--accent-beige);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <div>
+              <h4 style="font-size: 16px; font-weight: 500; margin-bottom: 5px;">ポイント利用</h4>
+              <p style="font-size: 13px; color: var(--text-medium);">現在のポイント残高: <span style="color: var(--accent-gold); font-weight: 600;">2,500P</span></p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="toggle-points">利用する</button>
+          </div>
+          <div id="points-input" style="display: none;">
+            <input type="number" class="form-input" id="points-amount" placeholder="利用するポイント数" min="0" max="2500" style="margin-bottom: 10px;">
+            <p style="font-size: 12px; color: var(--text-medium);">1ポイント = 1円として利用可能</p>
+          </div>
+        </div>
+
+        <!-- 利用規約 -->
+        <div style="margin-bottom: 25px;">
+          <label style="display: flex; align-items: start; gap: 10px; cursor: pointer;">
+            <input type="checkbox" required style="width: 20px; height: 20px; margin-top: 2px; cursor: pointer; flex-shrink: 0;">
+            <span style="font-size: 13px; color: var(--text-medium);">
+              <span style="color: var(--accent-gold);">利用規約</span>および<span style="color: var(--accent-gold);">キャンセルポリシー</span>に同意します
+            </span>
+          </label>
+        </div>
+
+        <!-- ボタン -->
+        <div style="display: flex; gap: 15px;">
+          <a href="dashboard.html" class="btn btn-outline" style="flex: 1;">キャンセル</a>
+          <button type="submit" class="btn btn-primary" style="flex: 1;">予約・決済へ進む</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    // グローバル変数
+    let couponDiscount = 0;
+    let appliedCoupon = null;
+
+    // コース選択で料金を計算
+    const courseSelect = document.getElementById('course-select');
+    const guestCourseSelect = document.getElementById('guest-course-select');
+    const priceSummary = document.getElementById('price-summary');
+    
+    function updatePriceSummary() {
+      const coursePrice = parseInt(courseSelect.options[courseSelect.selectedIndex]?.dataset.price || 0);
+      const guestPrice = parseInt(guestCourseSelect.options[guestCourseSelect.selectedIndex]?.dataset.price || 0);
+      const subtotal = coursePrice + guestPrice;
+      const discount = couponDiscount;
+      const total = Math.max(0, subtotal - discount);
+      
+      if (subtotal === 0) {
+        priceSummary.innerHTML = 'コースを選択してください';
+        return;
+      }
+      
+      let html = `
+        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+          <span>コース料金</span>
+          <span>${subtotal.toLocaleString()}円</span>
+        </div>
+      `;
+
+      if (couponDiscount > 0) {
+        html += `
+          <div style="display: flex; justify-content: space-between; margin-bottom: 5px; color: #2E7D32;">
+            <span>クーポン割引</span>
+            <span>-${discount.toLocaleString()}円</span>
+          </div>
+        `;
+      }
+
+      html += `
+        <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 600; color: var(--accent-gold); margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--border-light);">
+          <span>合計金額</span>
+          <span>${total.toLocaleString()}円</span>
+        </div>
+      `;
+      
+      priceSummary.innerHTML = html;
+    }
+    
+    courseSelect.addEventListener('change', updatePriceSummary);
+    guestCourseSelect.addEventListener('change', updatePriceSummary);
+
+    // クーポンの表示切り替え
+    const toggleCoupon = document.getElementById('toggle-coupon');
+    const couponInput = document.getElementById('coupon-input');
+    
+    toggleCoupon.addEventListener('click', function() {
+      if (couponInput.style.display === 'none') {
+        couponInput.style.display = 'block';
+        toggleCoupon.textContent = '使用しない';
+      } else {
+        couponInput.style.display = 'none';
+        toggleCoupon.textContent = '使用する';
+        couponDiscount = 0;
+        appliedCoupon = null;
+        document.getElementById('coupon-message').textContent = '';
+        updatePriceSummary();
+      }
+    });
+
+    // クーポン適用
+    const applyCouponBtn = document.getElementById('apply-coupon');
+    const couponCodeInput = document.getElementById('coupon-code');
+    const couponMessage = document.getElementById('coupon-message');
+    
+    applyCouponBtn.addEventListener('click', function() {
+      const code = couponCodeInput.value.trim().toUpperCase();
+      
+      // デモ用のクーポンコード
+      const validCoupons = {
+        'FIRST10': { discount: 2000, name: '初回限定10%OFF' },
+        'HOTEL20': { discount: 2400, name: 'ホテル宿泊20%OFF' },
+        'REST1000': { discount: 1000, name: 'レストラン1000円OFF' },
+        'BONUS2X': { discount: 0, name: 'ポイント2倍キャンペーン' }
+      };
+      
+      if (code === '') {
+        couponMessage.textContent = '';
+        couponMessage.style.color = '#C62828';
+        couponMessage.textContent = 'クーポンコードを入力してください';
+        return;
+      }
+      
+      if (validCoupons[code]) {
+        const coupon = validCoupons[code];
+        appliedCoupon = coupon;
+        
+        if (coupon.discount > 0) {
+          couponDiscount = coupon.discount;
+          couponMessage.textContent = '';
+          couponMessage.style.color = '#2E7D32';
+          couponMessage.textContent = `✓ ${coupon.name}が適用されました（${coupon.discount}円割引）`;
+        } else {
+          couponMessage.textContent = '';
+          couponMessage.style.color = '#2E7D32';
+          couponMessage.textContent = `✓ ${coupon.name}が適用されました（ポイントが2倍になります）`;
+        }
+        updatePriceSummary();
+      } else {
+        couponDiscount = 0;
+        appliedCoupon = null;
+        couponMessage.textContent = '';
+        couponMessage.style.color = '#C62828';
+        couponMessage.textContent = '無効なクーポンコードです';
+        updatePriceSummary();
+      }
+    });
+
+    // ポイント利用の表示切り替え
+    const togglePoints = document.getElementById('toggle-points');
+    const pointsInput = document.getElementById('points-input');
+    
+    togglePoints.addEventListener('click', function() {
+      if (pointsInput.style.display === 'none') {
+        pointsInput.style.display = 'block';
+        togglePoints.textContent = '利用しない';
+      } else {
+        pointsInput.style.display = 'none';
+        togglePoints.textContent = '利用する';
+      }
+    });
+
+    // フォーム送信
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      window.location.href = 'restaurant-payment.html';
+    });
+  </script>
+</body>
+</html>
+

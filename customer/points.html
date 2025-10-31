@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポイント管理 - 顧客管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Member Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ホーム</a></li>
+          <li><a href="points.html" style="color: var(--accent-gold);">ポイント</a></li>
+          <li><a href="history.html">利用履歴</a></li>
+          <li><a href="profile.html">マイページ</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <div class="user-avatar">山</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- ポイント残高カード -->
+    <div class="card" style="background: linear-gradient(135deg, var(--accent-gold-light), var(--primary-white)); border: 2px solid var(--accent-gold);">
+      <div style="text-align: center; padding: 20px 0;">
+        <div style="font-size: 14px; color: var(--text-medium); margin-bottom: 10px; letter-spacing: 1px;">現在のポイント残高</div>
+        <div class="point-display" style="font-size: 48px; margin: 20px 0;">2,500</div>
+        <div style="font-size: 12px; color: var(--text-medium);">有効期限: 2025/12/31</div>
+      </div>
+    </div>
+
+    <!-- ポイント履歴フィルター -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+        <div>
+          <h3 class="card-title" style="margin-bottom: 0; border: none; padding: 0;">ポイント履歴</h3>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <select class="form-input" style="width: auto; padding: 8px 12px;">
+            <option>すべて</option>
+            <option>付与のみ</option>
+            <option>利用のみ</option>
+          </select>
+          <select class="form-input" style="width: auto; padding: 8px 12px;">
+            <option>直近3ヶ月</option>
+            <option>直近6ヶ月</option>
+            <option>直近1年</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- ポイント付与履歴 -->
+    <div class="card">
+      <h3 class="card-title">ポイント付与履歴</h3>
+      <!-- デスクトップ表示 -->
+      <table class="table">
+        <thead>
+          <tr>
+            <th>日付</th>
+            <th>サービス</th>
+            <th>利用金額</th>
+            <th>付与ポイント</th>
+            <th>ステータス</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024/03/15</td>
+            <td>ホテル宿泊</td>
+            <td>50,000円</td>
+            <td style="color: var(--accent-gold); font-weight: 600; font-size: 16px;">+500</td>
+            <td><span class="badge badge-success">確定</span></td>
+          </tr>
+          <tr>
+            <td>2024/03/05</td>
+            <td>婚礼式場利用</td>
+            <td>250,000円</td>
+            <td style="color: var(--accent-gold); font-weight: 600; font-size: 16px;">+2,500</td>
+            <td><span class="badge badge-success">確定</span></td>
+          </tr>
+          <tr>
+            <td>2024/02/20</td>
+            <td>レストラン</td>
+            <td>15,000円</td>
+            <td style="color: var(--accent-gold); font-weight: 600; font-size: 16px;">+150</td>
+            <td><span class="badge badge-success">確定</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- モバイル表示 -->
+      <div class="table-mobile">
+        <div class="table-mobile-item">
+          <div class="table-mobile-item-header">
+            <div class="table-mobile-item-title">2024/03/15</div>
+            <span class="badge badge-success">確定</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">サービス</span>
+            <span class="table-mobile-item-value">ホテル宿泊</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用金額</span>
+            <span class="table-mobile-item-value">50,000円</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">付与ポイント</span>
+            <span class="table-mobile-item-value" style="color: var(--accent-gold); font-weight: 600;">+500</span>
+          </div>
+        </div>
+        <div class="table-mobile-item">
+          <div class="table-mobile-item-header">
+            <div class="table-mobile-item-title">2024/03/05</div>
+            <span class="badge badge-success">確定</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">サービス</span>
+            <span class="table-mobile-item-value">婚礼式場利用</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用金額</span>
+            <span class="table-mobile-item-value">250,000円</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">付与ポイント</span>
+            <span class="table-mobile-item-value" style="color: var(--accent-gold); font-weight: 600;">+2,500</span>
+          </div>
+        </div>
+        <div class="table-mobile-item">
+          <div class="table-mobile-item-header">
+            <div class="table-mobile-item-title">2024/02/20</div>
+            <span class="badge badge-success">確定</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">サービス</span>
+            <span class="table-mobile-item-value">レストラン</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用金額</span>
+            <span class="table-mobile-item-value">15,000円</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">付与ポイント</span>
+            <span class="table-mobile-item-value" style="color: var(--accent-gold); font-weight: 600;">+150</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ポイント利用履歴 -->
+    <div class="card">
+      <h3 class="card-title">ポイント利用履歴</h3>
+      <!-- デスクトップ表示 -->
+      <table class="table">
+        <thead>
+          <tr>
+            <th>日付</th>
+            <th>サービス</th>
+            <th>利用ポイント</th>
+            <th>利用後残高</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024/03/10</td>
+            <td>レストラン</td>
+            <td style="color: #C62828; font-weight: 600; font-size: 16px;">-1,000</td>
+            <td>2,000</td>
+          </tr>
+          <tr>
+            <td>2024/02/25</td>
+            <td>ホテル宿泊</td>
+            <td style="color: #C62828; font-weight: 600; font-size: 16px;">-2,000</td>
+            <td>3,150</td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- モバイル表示 -->
+      <div class="table-mobile">
+        <div class="table-mobile-item">
+          <div class="table-mobile-item-header">
+            <div class="table-mobile-item-title">2024/03/10</div>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">サービス</span>
+            <span class="table-mobile-item-value">レストラン</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用ポイント</span>
+            <span class="table-mobile-item-value" style="color: #C62828; font-weight: 600;">-1,000</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用後残高</span>
+            <span class="table-mobile-item-value">2,000</span>
+          </div>
+        </div>
+        <div class="table-mobile-item">
+          <div class="table-mobile-item-header">
+            <div class="table-mobile-item-title">2024/02/25</div>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">サービス</span>
+            <span class="table-mobile-item-value">ホテル宿泊</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用ポイント</span>
+            <span class="table-mobile-item-value" style="color: #C62828; font-weight: 600;">-2,000</span>
+          </div>
+          <div class="table-mobile-item-row">
+            <span class="table-mobile-item-label">利用後残高</span>
+            <span class="table-mobile-item-value">3,150</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ポイント利用ガイド -->
+    <div class="card" style="background: var(--accent-beige);">
+      <h3 class="card-title">ポイントのご利用について</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li style="padding: 10px 0; border-bottom: 1px solid var(--border-light);">
+          <strong>婚礼サービス:</strong> ポイントご利用可
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid var(--border-light);">
+          <strong>ホテルサービス:</strong> ポイントご利用可
+        </li>
+        <li style="padding: 10px 0;">
+          <strong>レストランサービス:</strong> ポイントご利用可
+        </li>
+      </ul>
+      <p style="margin-top: 20px; font-size: 13px; color: var(--text-medium);">
+        ポイントは各サービスで1ポイント=1円としてご利用いただけます。<br>
+        詳細については各店舗までお問い合わせください。
+      </p>
+    </div>
+  </main>
+</body>
+</html>
+

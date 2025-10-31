@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>顧客詳細 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html" style="color: var(--accent-gold);">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- 戻るリンク -->
+    <div style="margin-bottom: 20px;">
+      <a href="customers.html" style="color: var(--accent-gold); text-decoration: none; font-size: 14px;">← 顧客一覧に戻る</a>
+    </div>
+
+    <!-- 顧客基本情報 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 30px;">
+        <div style="display: flex; align-items: center; gap: 25px;">
+          <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-gold), #C9A961); display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; font-weight: 300;">
+            山
+          </div>
+          <div>
+            <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 8px; letter-spacing: 1px;">山田 太郎</h2>
+            <p style="color: var(--text-medium); font-size: 14px; margin-bottom: 10px;">顧客ID: CUST001</p>
+            <span class="badge badge-gold" style="font-size: 14px; padding: 6px 16px;">ゴールド会員</span>
+          </div>
+        </div>
+        <div style="text-align: right;">
+          <button class="btn btn-primary">ポイント付与</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">基本情報</h3>
+          <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px; width: 120px;">メールアドレス</td>
+              <td style="padding: 8px 0; font-size: 14px;">yamada@example.com</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">電話番号</td>
+              <td style="padding: 8px 0; font-size: 14px;">090-1234-5678</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">住所</td>
+              <td style="padding: 8px 0; font-size: 14px;">東京都渋谷区○○1-2-3</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">生年月日</td>
+              <td style="padding: 8px 0; font-size: 14px;">1990/01/01</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-medium); font-size: 13px;">登録日</td>
+              <td style="padding: 8px 0; font-size: 14px;">2024/01/01</td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 500; margin-bottom: 15px; color: var(--text-dark);">ポイント情報</h3>
+          <div style="padding: 20px; background: var(--secondary-white); border-radius: 8px;">
+            <div style="font-size: 32px; font-weight: 300; color: var(--accent-gold); margin-bottom: 10px;">2,500P</div>
+            <div style="font-size: 13px; color: var(--text-medium); margin-bottom: 15px;">現在のポイント残高</div>
+            <div style="padding-top: 15px; border-top: 1px solid var(--border-light);">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                <span style="font-size: 13px; color: var(--text-medium);">総獲得ポイント</span>
+                <span style="font-size: 14px; font-weight: 500;">3,400P</span>
+              </div>
+              <div style="display: flex; justify-content: space-between;">
+                <span style="font-size: 13px; color: var(--text-medium);">総利用ポイント</span>
+                <span style="font-size: 14px; font-weight: 500;">900P</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 利用実績 -->
+    <div class="card">
+      <h3 class="card-title">利用実績</h3>
+      <div class="grid grid-3" style="margin-bottom: 30px;">
+        <div class="stat-card">
+          <div class="stat-label">婚礼利用</div>
+          <div class="stat-value">1回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 250,000円</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">ホテル利用</div>
+          <div class="stat-value">3回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 150,000円</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">レストラン利用</div>
+          <div class="stat-value">5回</div>
+          <div style="font-size: 12px; color: var(--text-medium); margin-top: 5px;">合計: 75,000円</div>
+        </div>
+      </div>
+
+      <h4 style="font-size: 16px; font-weight: 500; margin-bottom: 15px;">最近の利用履歴</h4>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>日付</th>
+            <th>サービス</th>
+            <th>利用金額</th>
+            <th>ポイント</th>
+            <th>ステータス</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024/03/15</td>
+            <td>ホテル宿泊</td>
+            <td>50,000円</td>
+            <td style="color: var(--accent-gold);">+500</td>
+            <td><span class="badge badge-success">完了</span></td>
+          </tr>
+          <tr>
+            <td>2024/03/10</td>
+            <td>レストラン</td>
+            <td>10,000円</td>
+            <td style="color: #C62828;">-1,000</td>
+            <td><span class="badge badge-success">完了</span></td>
+          </tr>
+          <tr>
+            <td>2024/03/05</td>
+            <td>婚礼式場利用</td>
+            <td>250,000円</td>
+            <td style="color: var(--accent-gold);">+2,500</td>
+            <td><span class="badge badge-success">完了</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ポイント履歴 -->
+    <div class="card">
+      <h3 class="card-title">ポイント履歴</h3>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>日時</th>
+            <th>種別</th>
+            <th>サービス</th>
+            <th>ポイント</th>
+            <th>残高</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024/03/15 14:30</td>
+            <td><span class="badge badge-success">付与</span></td>
+            <td>ホテル宿泊</td>
+            <td style="color: var(--accent-gold); font-weight: 600;">+500</td>
+            <td>2,500</td>
+          </tr>
+          <tr>
+            <td>2024/03/10 19:15</td>
+            <td><span class="badge" style="background: #FFEBEE; color: #C62828;">利用</span></td>
+            <td>レストラン</td>
+            <td style="color: #C62828; font-weight: 600;">-1,000</td>
+            <td>2,000</td>
+          </tr>
+          <tr>
+            <td>2024/03/05 12:00</td>
+            <td><span class="badge badge-success">付与</span></td>
+            <td>婚礼式場利用</td>
+            <td style="color: var(--accent-gold); font-weight: 600;">+2,500</td>
+            <td>3,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
+

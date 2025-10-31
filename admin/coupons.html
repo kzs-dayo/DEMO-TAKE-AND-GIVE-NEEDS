@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クーポン管理 - 管理システム</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-content">
+      <a href="dashboard.html" class="logo">Admin Portal</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="dashboard.html">ダッシュボード</a></li>
+          <li><a href="customers.html">顧客管理</a></li>
+          <li><a href="points.html">ポイント管理</a></li>
+          <li><a href="guests.html">参列ゲスト</a></li>
+          <li><a href="coupons.html" style="color: var(--accent-gold);">クーポン配布</a></li>
+          <li><a href="email.html">メール配信</a></li>
+          <li><a href="analytics.html">顧客層分析</a></li>
+        </ul>
+      </nav>
+      <div class="user-menu">
+        <span style="font-size: 13px; color: var(--text-medium);">管理者</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ヘッダー -->
+    <div class="card" style="background: linear-gradient(135deg, var(--primary-white), var(--accent-beige)); border: none; margin-bottom: 30px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        <div>
+          <h2 style="font-size: 28px; font-weight: 300; margin-bottom: 8px; letter-spacing: 1px;">クーポン管理</h2>
+          <p style="color: var(--text-medium); font-size: 14px;">クーポンの配布・管理を行います</p>
+        </div>
+        <a href="coupon-new.html" class="btn btn-primary">新規クーポン作成</a>
+      </div>
+    </div>
+
+    <!-- 検索・フィルター -->
+    <div class="card">
+      <h3 class="card-title">クーポン検索</h3>
+      <div style="display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 15px; align-items: end;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">検索キーワード</label>
+          <input type="text" class="form-input" placeholder="クーポン名、クーポンコード">
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">ステータス</label>
+          <select class="form-input">
+            <option>すべて</option>
+            <option>配布中</option>
+            <option>配布停止</option>
+            <option>期限切れ</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label">有効期間</label>
+          <input type="month" class="form-input">
+        </div>
+        <button class="btn btn-primary" style="height: fit-content;">検索</button>
+      </div>
+    </div>
+
+    <!-- クーポン一覧 -->
+    <div class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3 class="card-title" style="margin-bottom: 0; border: none; padding: 0;">クーポン一覧</h3>
+        <div style="font-size: 13px; color: var(--text-medium);">
+          全 15 件中 1-20 件を表示
+        </div>
+      </div>
+      
+      <table class="table">
+        <thead>
+          <tr>
+            <th>クーポン名</th>
+            <th>クーポンコード</th>
+            <th>割引内容</th>
+            <th>配布数</th>
+            <th>利用数</th>
+            <th>有効期限</th>
+            <th>ステータス</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>初回限定10%OFF</td>
+            <td style="font-family: monospace; font-weight: 600; color: var(--accent-gold);">FIRST10</td>
+            <td>10%割引</td>
+            <td>500</td>
+            <td>120</td>
+            <td>2024/12/31</td>
+            <td><span class="badge badge-success">配布中</span></td>
+            <td><a href="coupon-detail.html?id=1" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>ホテル宿泊20%OFF</td>
+            <td style="font-family: monospace; font-weight: 600; color: var(--accent-gold);">HOTEL20</td>
+            <td>20%割引</td>
+            <td>200</td>
+            <td>45</td>
+            <td>2024/06/30</td>
+            <td><span class="badge badge-success">配布中</span></td>
+            <td><a href="coupon-detail.html?id=2" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>レストラン1000円OFF</td>
+            <td style="font-family: monospace; font-weight: 600; color: var(--accent-gold);">REST1000</td>
+            <td>1,000円割引</td>
+            <td>300</td>
+            <td>280</td>
+            <td>2024/03/31</td>
+            <td><span class="badge" style="background: #FFEBEE; color: #C62828;">期限切れ</span></td>
+            <td><a href="coupon-detail.html?id=3" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>ポイント2倍キャンペーン</td>
+            <td style="font-family: monospace; font-weight: 600; color: var(--accent-gold);">BONUS2X</td>
+            <td>ポイント2倍</td>
+            <td>1,000</td>
+            <td>350</td>
+            <td>2024/05/31</td>
+            <td><span class="badge badge-success">配布中</span></td>
+            <td><a href="coupon-detail.html?id=4" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+          <tr>
+            <td>婚礼式場5000円OFF</td>
+            <td style="font-family: monospace; font-weight: 600; color: var(--accent-gold);">WED5000</td>
+            <td>5,000円割引</td>
+            <td>100</td>
+            <td>15</td>
+            <td>2024/04/30</td>
+            <td><span class="badge badge-success">配布中</span></td>
+            <td><a href="coupon-detail.html?id=5" class="btn btn-secondary" style="padding: 6px 16px; font-size: 12px;">詳細</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ページネーション -->
+      <div style="display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--border-light);">
+        <button class="btn btn-outline" style="padding: 8px 16px; font-size: 13px;">前へ</button>
+        <div style="display: flex; gap: 5px;">
+          <button class="btn btn-secondary" style="padding: 8px 12px; font-size: 13px;">1</button>
+          <button class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;">2</button>
+          <button class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;">3</button>
+        </div>
+        <button class="btn btn-outline" style="padding: 8px 16px; font-size: 13px;">次へ</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+
